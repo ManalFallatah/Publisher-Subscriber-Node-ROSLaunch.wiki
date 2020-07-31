@@ -1,6 +1,6 @@
 ### Publisher Subscriber Nodes ROSLaunch wiki!
 
-How to run a publisher(listener) and subscriber(talker) nodes will be addressed in this page using ROS-NOETIC and PYTHON3
+How to run a publisher(talker) and subscriber(listener) nodes will be addressed in this page using ROS-NOETIC and PYTHON3
 
 > First it will be assumed that you already have ROS-NOETIC and PYTHON3 installed in your Ubuntu 20.
 

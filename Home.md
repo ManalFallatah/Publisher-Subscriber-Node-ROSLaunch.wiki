@@ -58,7 +58,7 @@ Now to setup all the work, go to the workspace folder
 
 `$ roscore`
 
---- Then in new Terminal: 
+### Then in new Terminal: 
 
 `$ source devel/setup.bash `
 
